@@ -11,20 +11,15 @@ It runs as two unprivileged Docker Compose services (`web` + single sequential
 dry-run checks and a read-only public status viewer.
 
 **Current release: [v0.2.3](https://github.com/Ike4roo/dckr-app-archkeeper/releases/latest).**
-The sanitized Docker image is distributed as a GitHub Release asset. This
-repository intentionally contains only this README and Releases.
 
 ## Release assets
 
 | Asset | Purpose |
 |---|---|
-| `archkeeper-0.2.3-docker.tar.gz` | Sanitized Docker image `archkeeper:0.2.3` (`docker load`) |
-| `archkeeper-0.2.3.tar.gz` | Sanitized source archive: app, tests, Compose files, `.env.example`, `DOCKER.md`, AppArmor profile |
+| `archkeeper-0.2.3-docker.tar.gz` | Docker image `archkeeper:0.2.3` (`docker load`) |
+| `archkeeper-0.2.3.tar.gz` | Source archive: app, tests, Compose files, `.env.example`, `DOCKER.md`, AppArmor profile |
 | `archkeeper-0.2.3.tar.gz.sha256` | Checksum for the source archive |
 | `SHA256SUMS` | Checksums for both downloadable archives |
-
-The distributed image and source contain no credentials, tokens, internal
-notes or host-specific configuration.
 
 ## Quick start
 
